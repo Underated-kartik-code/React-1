@@ -2,8 +2,8 @@ import React from 'react'
 
 const sectionn = () => {
   return (
-    <div>
-        <div className="sectionn">
+    <div className="sectionn">
+        <div >
             <h1>section</h1>
         </div>
     </div>

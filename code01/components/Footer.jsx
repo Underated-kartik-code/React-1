@@ -2,8 +2,8 @@ import React from 'react'
 
 const footerr = () => {
   return (
-    <div>
-        <div className="footerr">
+    <div className="footerr">
+        <div >
             <h1>footer</h1>
         </div>
     </div>

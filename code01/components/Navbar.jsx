@@ -2,8 +2,8 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div>
-        <div className="navbar">
+    <div className="navbar">
+        <div>
             <h1>Navbar</h1>
         </div>
     </div>
